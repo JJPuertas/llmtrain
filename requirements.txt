@@ -1,0 +1,4 @@
+# Install a CUDA-enabled PyTorch build first, then verify a CUDA tensor operation
+# with the command documented in README.md.
+# Unsloth installs its compatible training stack (transformers, TRL, PEFT, datasets).
+unsloth
